@@ -14,16 +14,14 @@ What this does:
 3. Runs `mise bootstrap --adopt` on `ricardodantas/dotfiles` (`main`), which:
    - Restores all tracked dotfiles directly into `~` and `~/.config/mise`
    - Installs system packages, apps, fonts, and Mac App Store apps natively via mise
+   - Applies macOS preferences natively via `[bootstrap.settings.macos.defaults]`
    - Activates `zsh` and installs configured `[tools]`
    - Enables the `mise-history` background watcher for automatic two-way sync across machines
 
 ### Post-install (macOS)
 
 1. Sign in to **1Password** and the **App Store** (for `mas` apps).
-2. Open a new shell and run:
-   ```bash
-   mise run setup_macos
-   ```
+2. Open a new shell (relaunch Dock/Finder or log out and back in for all macOS defaults to take effect).
 
 ## Day-to-Day Commands
 
@@ -46,4 +44,8 @@ mise dot sync && mise dot pull
 mise bootstrap packages status
 mise bootstrap packages apply
 mise bootstrap packages upgrade
+
+# Check or re-apply macOS defaults
+mise bootstrap macos defaults status
+mise bootstrap macos defaults apply
 ```

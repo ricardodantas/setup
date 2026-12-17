@@ -32,7 +32,7 @@ echo "==> Bootstrap complete!"
 if [[ "$(uname -s)" == "Darwin" ]]; then
   echo "Next on macOS:"
   echo "  1. Open 1Password and sign in (and sign in to the App Store for mas apps)."
-  echo "  2. Open a new shell and run: mise run setup_macos"
+  echo "  2. Open a new shell (relaunch Dock/Finder or log out and back in for all macOS defaults to take effect)."
 else
   echo "Open a new shell to activate mise and your shell config."
 fi
