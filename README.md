@@ -1,6 +1,6 @@
 # Setup
 
-Bootstrap a new macOS or Linux machine with [mise](https://mise.jdx.dev) and my private [`ricardodantas/dotfiles`](https://github.com/ricardodantas/dotfiles) setup repository (no Homebrew or Stow required).
+Bootstrap a new macOS or Linux machine with [mise](https://mise.jdx.dev) and my dotfiles setup repository (no Homebrew or Stow required).
 
 ## New Machine
 
